@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Symbiosis Admission Registration</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.name{
+    width:300px;
+    padding:8px;
+    border:2px solid blue;
+    margin-bottom:10px;
+}
+
+.email{
+    width:300px;
+    padding:8px;
+    border:2px solid green;
+    margin-bottom:10px;
+}
+
+.password{
+    width:300px;
+    padding:8px;
+    border:2px solid purple;
+    margin-bottom:10px;
+}
+
+</style>
+
+<script>
+
+function validateForm(){
+
+var name=document.getElementById("name").value;
+var email=document.getElementById("email").value;
+var pass=document.getElementById("password").value;
+var cpass=document.getElementById("confirm").value;
+
+if(name=="")
+{
+alert("Name cannot be empty");
+return false;
+}
+
+if(email=="")
+{
+alert("Email cannot be empty");
+return false;
+}
+
+if(pass.length<6)
+{
+alert("Password must be at least 6 characters");
+return false;
+}
+
+if(pass!=cpass)
+{
+alert("Passwords do not match");
+return false;
+}
+
+alert("Registration Successful");
+
+return true;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+    
+    <form onsubmit="return validateForm()">
+        
+        <h2>Symbiosis Admission Registration Form</h2>
+        
+Name:<br>
+<input type="text" id="name" class="name"><br><br>
+
+Email ID:<br>
+<input type="email" id="email" class="email"><br><br>
+
+Password:<br>
+<input type="password" id="password" class="password"><br><br>
+
+Confirm Password:<br>
+<input type="password" id="confirm" class="confirm"><br><br>
+
+Gender:<br>
+<input type="checkbox" class="gender"> Male
+<input type="checkbox" class="gender"> Female
+<input type="checkbox" class="gender"> Other
+<br><br>
+
+Course:<br>
+<select class="course">
+<option>Select Course</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>B.Tech</option>
+<option>MBA</option>
+</select>
+
+<br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>

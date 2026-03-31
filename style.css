@@ -1,0 +1,40 @@
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+background-color:#f2f2f2;
+
+background-image:url("college.webp");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+/* Confirm Password */
+.confirm{
+width:300px;
+padding:8px;
+border:2px solid red;
+margin-bottom:10px;
+}
+
+/* Gender */
+.gender{
+margin-right:10px;
+}
+
+/* Course Dropdown */
+.course{
+width:200px;
+padding:6px;
+border:2px solid orange;
+}
